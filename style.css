@@ -73,6 +73,20 @@ nav .目前頁面{color:var(--深藍)}
 .收藏{position:absolute;right:19px;top:21px;border:0;background:transparent;color:#aab4b4;font-size:23px;cursor:pointer}
 .收藏.已收藏{color:var(--橘)}
 .無結果{text-align:center;color:#718087;padding:25px}
+.履歷助手{padding:76px max(7vw,28px);display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center;background:#fffdf9}
+.履歷介紹 h2{margin:0;color:var(--深藍);font-size:34px;line-height:1.3;letter-spacing:-1px}
+.履歷介紹>p:not(.小標){color:#708087;font-size:14px;line-height:1.8;margin:18px 0 24px;max-width:365px}
+.職缺選擇{display:block;color:var(--深藍);font-size:13px;font-weight:700}
+.職缺選擇 select{display:block;width:100%;max-width:360px;margin-top:8px;padding:12px 13px;border:1px solid #e1e6e3;border-radius:9px;background:white;color:var(--字);font:13px "Noto Sans TC";outline-color:var(--橘);cursor:pointer}
+.履歷報告{background:#f0f8ef;border-radius:20px;padding:27px 30px;box-shadow:0 15px 34px #2446360c}
+.適合度列{display:flex;align-items:center;gap:18px;padding-bottom:20px;border-bottom:1px solid #d9e7d7}
+.分數圈{width:76px;height:76px;border-radius:50%;display:grid;place-content:center;background:var(--深藍);color:#fff;text-align:center}
+.分數圈 strong{font:800 28px Outfit;line-height:1}.分數圈 span{font-size:10px;color:#c7decd;margin-top:3px}
+.適合度列 p{margin:0 0 3px;color:#697d71;font-size:12px}.適合度列 h3{margin:0;color:var(--深藍);font-size:17px}
+.優化建議{margin:16px 0 19px;padding:11px 13px;border-radius:8px;background:white;color:#586b60;font-size:13px;line-height:1.6}
+.能力格線{display:grid;grid-template-columns:1fr 1fr;gap:24px}.能力格線 b{display:block;color:var(--深藍);font-size:13px;margin-bottom:10px}
+.能力標籤,.關鍵字標籤{display:flex;flex-wrap:wrap;gap:7px}.能力標籤 span,.關鍵字標籤 span{padding:5px 8px;border-radius:5px;background:#d9edd8;color:#39744a;font-size:11px}.關鍵字標籤 span{background:#fff0db;color:#b56a2c}
+.優化按鈕{margin-top:22px;width:100%;border:0;border-radius:9px;padding:12px;background:var(--深藍);color:white;font:700 13px "Noto Sans TC";cursor:pointer;transition:.2s}.優化按鈕:hover{background:var(--橘)}.優化按鈕 span{margin-left:7px;font-size:17px}
 .數據區{background:var(--深藍);color:white;display:grid;grid-template-columns:repeat(4,1fr);padding:37px max(7vw,28px);text-align:center}
 .數據區 div+div{border-left:1px solid #ffffff2e}
 .數據區 strong{font:700 31px Outfit}
@@ -95,6 +109,8 @@ nav{display:none}
 .首屏內容{width:100%}
 .首屏視覺{display:none}
 .職缺格線{grid-template-columns:repeat(2,1fr)}
+.履歷助手{grid-template-columns:1fr;gap:25px}
+.履歷介紹>p:not(.小標){max-width:600px}
 .資源區{grid-template-columns:1fr 1fr}
 .資源區>div:first-child{grid-column:1/-1}
 }
@@ -113,6 +129,10 @@ nav{display:none}
 .內容區{padding:52px 20px}
 .區塊標頭 h2{font-size:25px}
 .職缺格線{grid-template-columns:1fr}
+.履歷助手{padding:52px 20px}
+.履歷介紹 h2{font-size:29px}
+.履歷報告{padding:22px 18px}
+.能力格線{grid-template-columns:1fr;gap:17px}
 .數據區{grid-template-columns:repeat(2,1fr);gap:20px}
 .數據區 div+div{border-left:0}
 .資源區{padding:44px 20px;grid-template-columns:1fr}
