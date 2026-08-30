@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>職得開始｜應屆畢業生的第一份工作</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="導覽列">
+    <a class="品牌" href="#首頁" aria-label="職得開始首頁"><span class="品牌圖示" aria-hidden="true"><span class="芽莖"></span><span class="嫩葉 左葉"></span><span class="嫩葉 右葉"></span></span>職得開始</a>
+    <nav>
+      <a class="目前頁面" href="#職缺">探索職缺</a>
+      <a href="#公司">公司專區</a>
+      <a href="#資源">求職資源</a>
+    </nav>
+    <div class="導覽動作">
+      <button class="通知按鈕" aria-label="通知">♧<i></i></button>
+      <button class="個人按鈕" id="個人按鈕">林同學 <span>⌄</span></button>
+    </div>
+  </header>
+
+  <main id="首頁">
+    <section class="首屏">
+      <div class="首屏內容">
+        <p class="小標">告別校園，自信啟程</p>
+        <h1>找到你的第一份<br><em>理想工作</em></h1>
+        <p class="首屏說明">精選適合應屆畢業生的工作機會，讓每一次投遞，都成為職涯的起點。</p>
+        <div class="搜尋框">
+          <label><span>⌕</span><input id="關鍵字" type="search" placeholder="職稱、技能或公司" autocomplete="off"></label>
+          <label class="地點"><span>⌖</span><select id="地點篩選"><option value="全部">所有地點</option><option value="台北">台北市</option><option value="新竹">新竹市</option><option value="台中">台中市</option><option value="高雄">高雄市</option><option value="遠端">遠端</option></select></label>
+          <button id="搜尋按鈕">搜尋職缺</button>
+        </div>
+        <div class="熱門標籤"><span>熱門：</span><button>軟體工程</button><button>行銷企劃</button><button>產品設計</button><button>資料分析</button></div>
+      </div>
+      <div class="首屏視覺" aria-hidden="true">
+        <div class="圓形裝飾"></div><div class="方格裝飾">✦</div>
+        <div class="人物卡"><div class="人物頭像">👩🏻‍💻</div><div class="人物文字"><b>下一站，夢想公司</b><span>為未來的自己多走一步</span></div></div>
+      <div class="浮動卡 成長卡"><strong>+ 2,400</strong><span>本週新增工作</span></div>
+        <div class="浮動卡 時間卡"><span>◷</span><b>離你的機會<br>只差一次投遞</b></div>
+      </div>
+    </section>
+
+    <section class="內容區" id="職缺">
+      <div class="區塊標頭"><div><p class="小標">精選機會</p><h2>現在，就從這裡開始</h2></div><a href="#全部職缺">查看全部職缺 <span>→</span></a></div>
+      <div class="分類列" id="分類列">
+        <button class="分類啟用" data-category="全部">全部職缺</button><button data-category="工程技術">工程技術</button><button data-category="設計創意">設計創意</button><button data-category="商業行銷">商業行銷</button><button data-category="數據研究">數據研究</button><button data-category="人文社會">人文社會</button>
+      </div>
+      <div class="職缺格線" id="職缺列表"></div>
+      <p class="無結果" id="無結果" hidden>目前沒有符合的職缺，換個關鍵字試試看！</p>
+    </section>
+
+    <section class="數據區" id="公司"><div><strong>3,800<span>+</span></strong><p>合作企業</p></div><div><strong>12,000<span>+</span></strong><p>新鮮人職缺</p></div><div><strong>94<span>%</span></strong><p>求職者推薦</p></div><div><strong>24<span>hr</span></strong><p>平均回覆時間</p></div></section>
+
+    <section class="資源區" id="資源"><div><p class="小標">不只找工作</p><h2>我們陪你，準備好每一步</h2></div><div class="資源卡"><span>▣</span><b>履歷健檢</b><p>用一份好履歷，創造第一印象。</p><a href="#履歷">免費開始 →</a></div><div class="資源卡"><span>◉</span><b>模擬面試</b><p>預先練習，讓你自信說出自己。</p><a href="#面試">開始練習 →</a></div></section>
+  </main>
+
+  <div class="提示" id="提示" role="status"></div>
+  <footer>職得開始　·　為每一個剛踏入職場的你　·　創辦人 SIX ON FIRE</footer>
+  <script src="script.js"></script>
+</body>
+</html>
